@@ -5,20 +5,20 @@ LockFactoryServer is a java-based server. It offers some synchronization primiti
 The synchronization primitives offered and the connectors are configurable.
 
 
-### Server
+## Server
 
 1- [Launch](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/Launch)
 
 2- [Configuration and server](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/configAndSever)
 
-### Services
+## Services
 
 
 3- [Locks](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/Locks)
 
 4- [Semaphores](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/Semaphores)
 
-### Connections
+## Connections
 
 5- [gRPC](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/gRPC)
 
