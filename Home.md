@@ -9,7 +9,7 @@ The synchronization primitives offered and the connectors are configurable.
 
 1- [Launch](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/Launch)
 
-2- [Configuration and server](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/configAndSever)
+2- [Configuration and server](https://github.com/oscar-besga-panel/LockFactoryServer/wiki/Config-and-Sever)
 
 ## Services
 
