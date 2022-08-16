@@ -1,6 +1,5 @@
-### Launch 
 
-#### Start
+### Start
 
 To launch the server you can use the shadow/fat jar  which has all the libraries included
 
@@ -24,7 +23,7 @@ This will launch the server, that will be active until
 * or by the management service 
 * or by the OS (kill, shutdown, etc)
 
-#### Shutdown
+### Shutdown
 
 When stopped the server will make (or at least try) a gracefull shutdowm, closing connections and services.
 
