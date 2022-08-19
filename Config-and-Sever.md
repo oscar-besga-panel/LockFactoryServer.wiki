@@ -3,11 +3,9 @@
 The configuration is done via a properties file, it's path passed as argument to the server.  
 Or with default properties.  
 
-The class `LockFactoryConfReader` will read
-1. the argument path 
-2. if not file found, the file `lockConfigurationServer.properties` in the working directory
-3. if not, default values will be used.
-
+The class `LockFactoryServerMain` will read the argument path if passed, and the properties will be read for the configuration.  
+If no argument or the file doesn't exists, default configuration will be used.
+ 
 The class `LockFactoryConfiguration` will store the properties and give the components the values, the ones for the file or the default ones.
 
 ### Server
