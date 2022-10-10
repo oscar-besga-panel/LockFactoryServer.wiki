@@ -1,0 +1,1 @@
+As [wikipedia](https://en.wikipedia.org/wiki/Lock_(computer_science)) tells, a lock or a mutex is a synchronization primitive that allows one thread to obtain a resource and block others from accesing it, until is terminated and sends a signal to others to try to obtain the lock.
