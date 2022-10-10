@@ -10,10 +10,16 @@ The operations are
 * tryLock - If the lock is not taken, the first client obtains a token. If the lock is taken, the clients revieves an empty or null string. No waiting associated.
 * tryLockWithTimeOut - If the lock is not taken, the first client obtains a token. If the lock is taken, the client waits the given time. If token remains given, the clients revieves an empty or null string. You can send the time unit of the time out or assume it's milliseconds.
 * lockStatus - Given a token, it will tell you the status of the token
-* * ABSENT - there is no token
-* * UNLOCKED - there is a unlocked lock, ungiven token
-* * OWNER - you and this token are the owners of the lock
-* * OTHER - other client with other token is the owner of the lock
+  * ABSENT - there is no token
+  * UNLOCKED - there is a unlocked lock, ungiven token
+  * OWNER - you and this token are the owners of the lock
+  * OTHER - other client with other token is the owner of the lock
 * unLock - returns true if you provide the current token to unlock the lock and allow other clients to obaint the lock and the token, false otherwise
+
+Only in gRPC, there is an asynLock operation, works as the lock call; but will return the response asynchronously and when the lock is unlocked (it can be in a moment before the call)
+
+Locks will stay forever in memory if they are locked (token given) and will be removed eventually if unlocked (token not given).
+( There is no problem in reusing a lock name that has been used for a removed lock. )
+
 
 
